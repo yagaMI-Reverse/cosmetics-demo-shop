@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О бренде — GLOW LAB</title>
+<meta name="description" content="GLOW LAB — небольшая мануфактура натуральной косметики в Подмосковье. История, доставка за 2-4 дня, гарантия свежести.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">GLOW LAB<span class="dot">.</span></a>
+  <nav class="site-nav sans">
+    <a href="index.html">Главная</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="about.html" aria-current="page">О бренде</a>
+    <a href="about.html#delivery">Доставка</a>
+  </nav>
+  <a class="nav-cta sans" href="catalog.html">В каталог</a>
+</header>
+
+<main>
+  <section class="story">
+    <svg viewBox="0 0 280 260" role="img" aria-label="Иллюстрация мануфактуры: рабочий стол с флаконами и растениями">
+      <rect x="10" y="170" width="260" height="10" rx="5" fill="var(--rule)"/>
+      <path d="M40 170 Q30 110 70 70" stroke="var(--sage)" stroke-width="3" fill="none" opacity="0.5"/>
+      <ellipse cx="66" cy="76" rx="9" ry="15" fill="var(--sage)" opacity="0.5" transform="rotate(-15 66 76)"/>
+      <ellipse cx="50" cy="100" rx="8" ry="13" fill="var(--sage)" opacity="0.4" transform="rotate(15 50 100)"/>
+      <g transform="translate(90,90)">
+        <rect x="0" y="30" width="60" height="80" rx="14" fill="var(--clay-soft)"/>
+        <rect x="16" y="0" width="28" height="34" rx="8" fill="var(--clay)"/>
+        <rect x="10" y="60" width="40" height="5" rx="2.5" fill="#ffffff" opacity="0.5"/>
+      </g>
+      <g transform="translate(170,110)">
+        <ellipse cx="35" cy="70" rx="38" ry="12" fill="var(--sage-soft)"/>
+        <rect x="0" y="16" width="70" height="56" rx="16" fill="var(--panel)" stroke="var(--rule)"/>
+        <ellipse cx="35" cy="16" rx="38" ry="12" fill="var(--sage-soft)"/>
+        <ellipse cx="35" cy="12" rx="30" ry="8" fill="var(--sage)"/>
+      </g>
+    </svg>
+    <div>
+      <div class="eyebrow sans">О бренде</div>
+      <h1 style="margin-top:8px;">Мануфактура на 6 человек, а не завод на 600</h1>
+      <p class="lead sans" style="margin-top:14px;">GLOW LAB начался в 2021 году с одной сыворотки,
+        которую основательница варила для себя — не могла найти уход без силиконов, который
+        реально работает на чувствительной коже. Сейчас в команде 6 человек, сборка вручную,
+        партии небольшие — зато состав известен до последнего процента.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Как всё начиналось</h2>
+    <div class="timeline sans" style="max-width:640px;">
+      <div class="tl-item"><div class="tl-year">2021</div><p>Первая сыворотка сварена на кухне,
+        протестирована на 12 подругах — 9 попросили ещё.</p></div>
+      <div class="tl-item"><div class="tl-year">2022</div><p>Аренда небольшой мануфактуры в
+        Подмосковье, первая партия из 6 средств, полный состав на этикетке.</p></div>
+      <div class="tl-item"><div class="tl-year">2024</div><p>2 400+ заказов, всё ещё вручную —
+        принципиально не переходим на массовое производство.</p></div>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <h2>Доставка</h2>
+    <div class="facts sans" style="margin-top:24px;">
+      <div class="fact"><div class="k">По Москве</div><div class="v">1 день</div></div>
+      <div class="fact"><div class="k">По России</div><div class="v">2-4 дня</div></div>
+      <div class="fact"><div class="k">Бесплатно от</div><div class="v">3 000 ₽</div></div>
+      <div class="fact"><div class="k">Рассрочка</div><div class="v">0% на 4 платежа</div></div>
+    </div>
+    <p class="lead sans" style="margin-top:20px;">Отправляем СДЭК и Почтой России. Курьер по
+      Москве — в день заказа, если оформлен до 14:00.</p>
+  </section>
+
+  <section id="guarantee">
+    <h2>Гарантия и хранение</h2>
+    <p class="lead sans" style="margin-top:14px;">Гарантия свежести — 6 месяцев с момента
+      вскрытия при хранении в холодильнике для масла с шиповником; для остальных средств —
+      12 месяцев с даты изготовления, указанной на дне упаковки. Если продукт не подошёл —
+      разбираем состав вместе и подбираем замену.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div>
+    <a href="index.html" class="logo">GLOW LAB<span class="dot">.</span></a>
+    <p class="disclaimer sans">Тестовый демо-лендинг для проверки vibe-agent-mcp. Не действующий
+      магазин, заказы не принимаются, оплата не подключена.
+      <a href="https://github.com/yagaMI-Reverse/cosmetics-demo-shop">Исходный код</a>.</p>
+  </div>
+  <div class="cols sans">
+    <div><h4>Магазин</h4><ul><li><a href="catalog.html">Каталог</a></li><li><a href="about.html">О бренде</a></li></ul></div>
+    <div><h4>Покупателям</h4><ul><li><a href="about.html#delivery">Доставка</a></li><li><a href="about.html#guarantee">Гарантия</a></li></ul></div>
+  </div>
+</footer>
+
+</body>
+</html>
