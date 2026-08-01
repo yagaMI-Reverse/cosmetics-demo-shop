@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLOW LAB — натуральная косметика ручной сборки</title>
+<meta name="description" content="GLOW LAB — уходовая косметика на растительной основе. Скидка 20% на первый заказ, доставка за 2-4 дня по России, бесплатно от 3000 ₽.">
+<style>
+  @font-face {
+    font-family: "Fraunces-fallback";
+    src: local("Georgia");
+  }
+  :root {
+    --bg: #f6f3ec;
+    --panel: #ffffff;
+    --ink: #262420;
+    --ink-dim: #6b6459;
+    --sage: #5c6e57;
+    --sage-dark: #435040;
+    --clay: #b5673f;
+    --rule: #e3ddce;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1b18;
+      --panel: #242320;
+      --ink: #f1ede4;
+      --ink-dim: #b3ab9c;
+      --sage: #93a988;
+      --sage-dark: #b7c9ae;
+      --clay: #e2916a;
+      --rule: #3a382f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1c1b18; --panel: #242320; --ink: #f1ede4; --ink-dim: #b3ab9c;
+    --sage: #93a988; --sage-dark: #b7c9ae; --clay: #e2916a; --rule: #3a382f;
+  }
+  :root[data-theme="light"] {
+    --bg: #f6f3ec; --panel: #ffffff; --ink: #262420; --ink-dim: #6b6459;
+    --sage: #5c6e57; --sage-dark: #435040; --clay: #b5673f; --rule: #e3ddce;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Fraunces-fallback", "Times New Roman", serif;
+  }
+  .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  header {
+    padding: 18px 6vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--rule);
+  }
+  .logo { font-size: 20px; font-weight: 700; letter-spacing: 0.04em; }
+  nav.sans { display: flex; gap: 24px; font-size: 14px; color: var(--ink-dim); }
+  .hero {
+    padding: 64px 6vw 48px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 40px;
+    align-items: center;
+  }
+  @media (max-width: 800px) { .hero { grid-template-columns: 1fr; } }
+  .eyebrow.sans {
+    color: var(--clay); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600;
+  }
+  h1 { font-size: clamp(30px, 4.4vw, 48px); line-height: 1.12; margin: 10px 0 16px; text-wrap: balance; }
+  .lead.sans { color: var(--ink-dim); font-size: 17px; line-height: 1.6; max-width: 46ch; }
+  .badges.sans { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+  .badge {
+    background: var(--panel); border: 1px solid var(--rule); border-radius: 999px;
+    padding: 8px 14px; font-size: 13px; color: var(--sage-dark); font-weight: 600;
+  }
+  .hero-card {
+    background: var(--panel); border: 1px solid var(--rule); border-radius: 18px;
+    padding: 28px; display: flex; flex-direction: column; gap: 14px;
+  }
+  .hero-card .price { font-size: 34px; font-weight: 700; }
+  .hero-card .old { color: var(--ink-dim); text-decoration: line-through; font-size: 16px; }
+  section { padding: 40px 6vw; }
+  h2 { font-size: 26px; margin: 0 0 22px; }
+  .catalog { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  @media (max-width: 800px) { .catalog { grid-template-columns: 1fr; } }
+  .product { background: var(--panel); border: 1px solid var(--rule); border-radius: 14px; padding: 20px; }
+  .product h3 { margin: 0 0 6px; font-size: 18px; }
+  .product p.sans { color: var(--ink-dim); font-size: 14px; line-height: 1.55; margin: 0 0 12px; }
+  .product .price.sans { font-weight: 700; font-size: 17px; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  @media (max-width: 800px) { .facts { grid-template-columns: 1fr 1fr; } }
+  .fact { background: var(--panel); border: 1px solid var(--rule); border-radius: 14px; padding: 20px; }
+  .fact .sans.k { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-dim); }
+  .fact .v { font-size: 22px; font-weight: 700; margin-top: 6px; }
+  .reviews { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 800px) { .reviews { grid-template-columns: 1fr; } }
+  .review { background: var(--panel); border: 1px solid var(--rule); border-radius: 14px; padding: 20px; }
+  .review .sans.who { color: var(--ink-dim); font-size: 13px; margin-top: 10px; }
+  footer.sans {
+    padding: 30px 6vw 40px; border-top: 1px solid var(--rule); color: var(--ink-dim); font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">GLOW LAB</div>
+  <nav class="sans">
+    <span>Каталог</span><span>О бренде</span><span>Доставка</span><span>Отзывы</span>
+  </nav>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="eyebrow sans">Натуральная косметика ручной сборки</div>
+    <h1>Уход, который читает состав вслух — и не боится этого</h1>
+    <p class="lead sans">GLOW LAB собирает кремы, сыворотки и масла из растительных компонентов
+      на небольшой мануфактуре в Подмосковье. Без силиконов и сульфатов, с полным составом
+      на каждой банке.</p>
+    <div class="badges sans">
+      <span class="badge">Скидка 20% на первый заказ</span>
+      <span class="badge">Бесплатная доставка от 3000 ₽</span>
+      <span class="badge">Рассрочка 0% на 4 платежа</span>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="eyebrow sans">Хит продаж</div>
+    <h3 style="margin:0;">Сыворотка с ниацинамидом 10%</h3>
+    <div><span class="price">1 590 ₽</span> <span class="old">1 990 ₽</span></div>
+    <p class="sans" style="color:var(--ink-dim); font-size:14px; line-height:1.5; margin:0;">
+      30 мл, для жирной и комбинированной кожи. Доставка за 2-4 дня по России,
+      по Москве — за 1 день курьером.</p>
+  </div>
+</div>
+
+<section>
+  <h2>Каталог</h2>
+  <div class="catalog">
+    <div class="product">
+      <h3>Крем-барьер с керамидами</h3>
+      <p class="sans">Восстанавливает защитный барьер кожи за 14 дней регулярного применения.
+        50 мл, для сухой и чувствительной кожи.</p>
+      <div class="price sans">1 890 ₽</div>
+    </div>
+    <div class="product">
+      <h3>Масло для лица с шиповником</h3>
+      <p class="sans">Холодного отжима, без отдушек. Гарантия свежести — 6 месяцев с момента
+        вскрытия при хранении в холодильнике.</p>
+      <div class="price sans">1 290 ₽</div>
+    </div>
+    <div class="product">
+      <h3>Пилинг-скатка с миндальной кислотой</h3>
+      <p class="sans">Мягкое обновление кожи без абразивных частиц. 100 мл, подходит для
+        ежедневного использования.</p>
+      <div class="price sans">990 ₽</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Коротко о важном</h2>
+  <div class="facts sans">
+    <div class="fact">
+      <div class="k">Доставка</div>
+      <div class="v">2-4 дня</div>
+    </div>
+    <div class="fact">
+      <div class="k">Бесплатно от</div>
+      <div class="v">3 000 ₽</div>
+    </div>
+    <div class="fact">
+      <div class="k">Скидка на первый заказ</div>
+      <div class="v">20%</div>
+    </div>
+    <div class="fact">
+      <div class="k">Довольных клиентов</div>
+      <div class="v">2 400+</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Отзывы</h2>
+  <div class="reviews">
+    <div class="review">
+      <p class="sans" style="margin:0; line-height:1.55;">«Сыворотка правда без спирта в составе —
+        проверила по этикетке. Кожа перестала шелушиться за две недели».</p>
+      <div class="sans who">Марина, Москва</div>
+    </div>
+    <div class="review">
+      <p class="sans" style="margin:0; line-height:1.55;">«Заказывала крем-барьер, пришёл на третий
+        день. Упаковка аккуратная, состав написан честно, без маркетингового мусора».</p>
+      <div class="sans who">Ольга, Казань</div>
+    </div>
+  </div>
+</section>
+
+<footer class="sans">
+  GLOW LAB — тестовый демо-лендинг для проверки vibe-agent-mcp (генерация и preflight-контроль
+  рекламных объявлений). Не является действующим интернет-магазином, заказы не принимаются.
+  Исходный код: <a href="https://github.com/yagaMI-Reverse/cosmetics-demo-shop">github.com/yagaMI-Reverse/cosmetics-demo-shop</a>
+</footer>
+
+</body>
+</html>
